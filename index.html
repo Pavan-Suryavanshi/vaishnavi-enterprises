@@ -3,111 +3,308 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Vaishnavi Enterprises | Core Cutting Pune</title>
-
-<!-- SEO -->
-<meta name="description" content="Vaishnavi Enterprises provides core cutting, concrete drilling, demolition and anchoring services in Pune. Contact now for professional work.">
-<meta name="keywords" content="core cutting pune, concrete drilling pune, demolition contractor pune, hilti work pune">
-<meta name="author" content="Vaishnavi Enterprises">
-
-<!-- Favicon -->
-<link rel="icon" href="images/image1.jpeg">
-
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
-<!-- CSS -->
+<title>Vaishnavi Enterprises | Core Cutting & Concrete Solutions Pune</title>
+<meta name="description" content="Vaishnavi Enterprises – Specialist in core cutting, concrete drilling, anchoring, demolition and rock cutting in Pune. Contact now.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-
 </head>
-
 <body>
 
-<!-- NAVBAR -->
-<nav>Vaishnavi Enterprises</nav>
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">VE</div>
+    <div class="nav-logo-text">Vaishnavi <span>Enterprises</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://wa.me/918857089988" class="nav-cta">WhatsApp Us</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" onclick="closeMobile()">About</a></li>
+    <li><a href="#services" onclick="closeMobile()">Services</a></li>
+    <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+    <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    <li><a href="https://wa.me/918857089988" class="mobile-wa">💬 WhatsApp Us</a></li>
+  </ul>
+</div>
 
 <!-- HERO -->
-<section class="hero">
-<h1>Concrete Cutting & Core Drilling Experts</h1>
-<p>Professional Contractor Services in Pune</p>
-
-<a href="tel:8857089988" class="btn">Call Now</a>
-<a href="https://wa.me/918857089988" class="btn">WhatsApp</a>
+<section class="hero" id="hero">
+  <div class="hero-bg" style="background-image: url('images/workngOfMachine.jpeg');"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">HILTI Certified Applicators · Pune</div>
+    <h1>Precision Concrete<br><em>Cutting & Drilling</em><br>Experts</h1>
+    <p class="hero-sub">Vaishnavi Enterprises delivers world-class core cutting, anchoring, demolition and rock cutting solutions across Pune with certified HILTI equipment.</p>
+    <div class="hero-btns">
+      <a href="tel:8857089988" class="btn-primary">📞 Call Now — 8857089988</a>
+      <a href="https://wa.me/918857089988" class="btn-outline">💬 WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Client Trust</div>
+    </div>
+  </div>
 </section>
 
 <!-- ABOUT -->
-<section class="section">
-<h2>About Us</h2>
-<p>
-Vaishnavi Enterprises specializes in core cutting, drilling, anchoring,
-and demolition work using advanced machinery and skilled professionals.
-</p>
+<section id="about">
+  <div class="about-grid">
+    <div class="about-image-wrap reveal-left">
+      <img src="images/machinePic.jpeg" alt="Vaishnavi Enterprises Equipment">
+    </div>
+    <div class="reveal-right">
+      <div class="section-tag">About Us</div>
+      <h2 class="section-title">Built on Trust,<br><span>Precision & Results</span></h2>
+      <p class="section-desc">Vaishnavi Enterprises is a Pune-based specialist contractor offering high-precision concrete cutting, core drilling, anchoring and demolition services. With HILTI-certified equipment and experienced professionals, we deliver reliable results on time.</p>
+      <div class="about-highlights">
+        <div class="highlight-card">
+          <div class="highlight-icon">🔴</div>
+          <div class="highlight-title">HILTI Certified</div>
+          <div class="highlight-desc">Official HILTI applicator using premium tools for quality results.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">⚙️</div>
+          <div class="highlight-title">Advanced Machinery</div>
+          <div class="highlight-desc">Latest core cutting, wall saw and floor saw machines on-site.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🏗️</div>
+          <div class="highlight-title">End-to-End Work</div>
+          <div class="highlight-desc">From drilling to demolition — we handle every aspect of the job.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🤝</div>
+          <div class="highlight-title">Trusted Contractor</div>
+          <div class="highlight-desc">Preferred by builders, architects and developers across Pune.</div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- SERVICES -->
-<section class="section">
-<h2>Our Services</h2>
-
-<div class="services">
-<div class="card">Core Cutting</div>
-<div class="card">Concrete Drilling</div>
-<div class="card">Concrete Breaking</div>
-<div class="card">Anchor Fixing</div>
-<div class="card">Slab Cutting</div>
-<div class="card">Wall Saw Cutting</div>
-<div class="card">Rock Cutting</div>
-<div class="card">Hilti Chemical Work</div>
-</div>
-
+<section id="services">
+  <div class="services-header">
+    <div class="reveal">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title">Our <span>Services</span></h2>
+    </div>
+    <p class="section-desc reveal" style="text-align:right; max-width:360px;">Comprehensive concrete and structural services delivered with precision and safety.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal" style="transition-delay:0.05s">
+      <div class="service-num">01</div>
+      <div class="service-icon">⭕</div>
+      <div class="service-name">Core Cutting</div>
+      <div class="service-desc">Precise circular holes in concrete slabs, walls and floors for MEP and structural purposes.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.1s">
+      <div class="service-num">02</div>
+      <div class="service-icon">🔩</div>
+      <div class="service-name">Anchoring & Rebairing</div>
+      <div class="service-desc">HILTI chemical and mechanical anchor fixing with pull-out testing for structural integrity.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.15s">
+      <div class="service-num">03</div>
+      <div class="service-icon">🪨</div>
+      <div class="service-name">Concrete Breaking</div>
+      <div class="service-desc">Controlled demolition of RCC structures using compressors, breakers and splitters.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.2s">
+      <div class="service-num">04</div>
+      <div class="service-icon">🪚</div>
+      <div class="service-name">Concrete Sawing</div>
+      <div class="service-desc">Floor saw and wall saw cutting for precise openings in roads, slabs and structures.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.25s">
+      <div class="service-num">05</div>
+      <div class="service-icon">💎</div>
+      <div class="service-name">All Types Hole Drilling</div>
+      <div class="service-desc">From small anchor holes to large-diameter bores — any size, any depth, any material.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.3s">
+      <div class="service-num">06</div>
+      <div class="service-icon">🌋</div>
+      <div class="service-name">Rock Cutting & Splitting</div>
+      <div class="service-desc">Rock splitter and drill-based rock cutting for foundation and excavation projects.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.35s">
+      <div class="service-num">07</div>
+      <div class="service-icon">🔬</div>
+      <div class="service-name">Bar Detector Testing</div>
+      <div class="service-desc">Non-destructive rebar scanning to safely locate steel before drilling or cutting.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.4s">
+      <div class="service-num">08</div>
+      <div class="service-icon">💨</div>
+      <div class="service-name">Air Compressor & Breaker</div>
+      <div class="service-desc">High-powered air compressor services for demolition, cleaning and breaking applications.</div>
+      <div class="service-arrow">Enquire Now →</div>
+    </div>
+  </div>
 </section>
 
-<!-- GALLERY -->
-<section class="section">
-<h2>Our Work</h2>
-
-<div class="gallery">
-<img src="images/image1.jpeg">
-<img src="images/machinePic.jpeg">
-<img src="images/img2.jpeg">
-<img src="images/workngOfMachine.jpeg">
-</div>
-
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-header">
+    <div class="reveal">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+    </div>
+  </div>
+  <div class="projects-scroll">
+    <div class="project-card reveal">
+      <img src="images/image1.jpeg" alt="Work Site Projects">
+      <div class="project-overlay">
+        <div class="project-category">Multi-Service</div>
+        <div class="project-name">Concrete Cutting & Drilling Operations</div>
+        <div class="project-detail">Complete core cutting, floor sawing, anchoring and pile breaking services delivered across multiple Pune sites.</div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.1s">
+      <img src="images/img2.jpeg" alt="HILTI Equipment">
+      <div class="project-overlay">
+        <div class="project-category">HILTI Certified</div>
+        <div class="project-name">HILTI Applicator Work — Core Drilling</div>
+        <div class="project-detail">Precision anchor fixing, core drilling and chemical bonding using HILTI certified equipment and materials.</div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.2s">
+      <img src="images/machinePic.jpeg" alt="Machine Setup">
+      <div class="project-overlay">
+        <div class="project-category">Equipment</div>
+        <div class="project-name">New Equipment — Auspicious Inauguration</div>
+        <div class="project-detail">Fleet expansion and tool inauguration — Guru cutting machines, hydraulic systems and wall saw assemblies blessed before deployment.</div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.3s">
+      <img src="images/workngOfMachine.jpeg" alt="Industrial Site Work">
+      <div class="project-overlay">
+        <div class="project-category">Industrial</div>
+        <div class="project-name">Heavy Industrial Concrete Demolition</div>
+        <div class="project-detail">Large-scale machine foundation demolition in an industrial facility, using hydraulic splitters and compressor-driven equipment.</div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- CONTACT -->
-<section class="section contact">
-<h2>Contact Us</h2>
-
-<p><strong>Vaishnavi Enterprises</strong></p>
-<p>📞 8857089988 / 8806180909</p>
-<p>📍 Katraj, Pune, Maharashtra, India</p>
-<p>📧 motiramkadam8175@gmail.com</p>
-
-<a href="https://wa.me/918857089988" class="btn">Chat on WhatsApp</a>
-
+<section id="contact">
+  <div class="reveal" style="text-align:center;">
+    <div class="section-tag" style="justify-content:center;">Get In Touch</div>
+    <h2 class="section-title">Contact <span>Us</span></h2>
+  </div>
+  <div class="contact-grid">
+    <div class="reveal-left">
+      <p class="section-desc">Ready to start your project? Our team is available to discuss your requirements and provide a quote quickly.</p>
+      <div class="contact-info-items">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">8857089988 &nbsp;|&nbsp; 9890399305</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">motiramkadam8175@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Nr. Prerna Hospital, Sarve No. 16/1/57,<br>Sukhasagar Road, Katraj, Pune – 411 046</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">👤</div>
+          <div>
+            <div class="contact-label">Contact Person</div>
+            <div class="contact-value">Motiram G. Kadam</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-cta reveal-right">
+      <h3>Start Your Project<br>Today</h3>
+      <p>Reach us instantly on WhatsApp or give us a call. We respond fast and provide same-day site visits for urgent jobs in Pune.</p>
+      <div class="contact-cta-btns">
+        <a href="https://wa.me/918857089988" class="btn-wa">💬 Chat on WhatsApp</a>
+        <a href="tel:8857089988" class="btn-call">📞 Call 8857089988</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- FOOTER -->
-<section style="background:#000; padding:20px; font-size:14px; text-align:center; color:#aaa;">
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h4>Vaishnavi Enterprises</h4>
+      <p>HILTI Applicators &amp; Contractors. Specialists in core cutting, concrete drilling, anchoring and demolition across Pune.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Core Cutting</a></li>
+        <li><a href="#services">Anchoring &amp; Rebairing</a></li>
+        <li><a href="#services">Concrete Breaking</a></li>
+        <li><a href="#services">Rock Cutting</a></li>
+        <li><a href="#services">Hole Drilling</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:8857089988">8857089988</a></li>
+        <li><a href="tel:9890399305">9890399305</a></li>
+        <li><a href="mailto:motiramkadam8175@gmail.com">motiramkadam8175@gmail.com</a></li>
+        <li><a href="#contact">Katraj, Pune 411046</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Vaishnavi Enterprises. All rights reserved. | All images are actual project photographs.</p>
+    <p>This website is for informational purposes only and does not constitute a legal contract.</p>
+  </div>
+</footer>
 
-<p>© 2026 Vaishnavi Enterprises. All rights reserved.</p>
+<!-- FLOATING WA -->
+<a href="https://wa.me/918857089988" class="float-wa" title="Chat on WhatsApp">💬</a>
 
-<p>
-All images displayed on this website are actual project work and are for reference purposes only.
-</p>
-
-<p>
-This website is for informational purposes and does not constitute a legal contract.
-</p>
-
-</section>
-
-<!-- FLOAT BUTTON -->
-<a href="https://wa.me/918857089988" class="whatsapp">💬</a>
-
-<!-- JS -->
 <script src="js/script.js"></script>
-
 </body>
 </html>
